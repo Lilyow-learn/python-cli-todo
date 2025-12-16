@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "task": "Belajar Python",
+    "done": false
+  },
+  {
+    "id": 2,
+    "task": "Belajar GitHub",
+    "done": false
+  },
+  {
+    "id": 3,
+    "task": "Belajar skuyyb",
+    "done": false
+  },
+  {
+    "id": 4,
+    "task": "yok bisa",
+    "done": true
+  }
+]
